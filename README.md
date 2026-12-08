@@ -18,6 +18,14 @@ I build systems that people actually use, on my own and in teams: an AI résumé
 | **[E-commerce Platform](https://github.com/Ewurakua419/final_project_database)** | Full marketplace with carts, checkout, vendor orders and shipping tracking, on a normalized relational database. | Team of 4, top contributor. Stored procedures, API and frontend, stock validation at checkout. | MySQL, Flask, JavaScript |
 | **[Logic Circuit Simulator](https://github.com/issahtiyum/Logic-Circuit-Simulator)** | Build and simulate digital logic circuits. | Solo | Python |
 
+<table>
+  <tr>
+    <td width="33%" align="center"><a href="https://resumaide.vercel.app"><img src="assets/resumaide.png" alt="Resumaide home page"></a><br><sub><b>Resumaide</b></sub></td>
+    <td width="33%" align="center"><a href="https://landchain-web-production.linostdarikai.workers.dev"><img src="assets/landchain.png" alt="LandChain Ghana landing page"></a><br><sub><b>LandChain Ghana</b></sub></td>
+    <td width="33%" align="center"><a href="https://github.com/issahtiyum/Logic-Circuit-Simulator"><img src="assets/logic-circuit-simulator.png" alt="Logic Circuit Simulator with a truth table"></a><br><sub><b>Logic Circuit Simulator</b></sub></td>
+  </tr>
+</table>
+
 ## Toolbox
 
 **Languages**
