@@ -1,10 +1,10 @@
-<div align="center">
+
 
 # Haris Issah Tiyumtaba
 
-</div>
 
----
+
+
 
 I build web apps that people actually use: an AI résumé assistant for job seekers, a digital logic circuit simulator, and machine learning models that make sense of real-world data. Lately I've been going deeper on machine learning, working through neural networks, predictive analytics and LLM decision-support labs alongside daily algorithm practice.
 
