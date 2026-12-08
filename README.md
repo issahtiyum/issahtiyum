@@ -1,12 +1,12 @@
-<div align="center">
+
 
 # Haris Issah Tiyumtaba
 
-</div>
 
----
 
-I build web apps that people actually use, on my own and in teams: an AI résumé assistant for job seekers, a blockchain land register for Ghana, and machine learning models that flag companies at risk of bankruptcy. Lately I've been going deeper on machine learning, working through neural networks, predictive analytics and LLM decision-support labs alongside daily algorithm practice.
+
+
+I build systems that people actually use, on my own and in teams: an AI résumé assistant for job seekers, a blockchain land register for Ghana, and machine learning models that flag companies at risk of bankruptcy. Lately I've been going deeper on machine learning, working through neural networks, predictive analytics and LLM decision-support labs alongside daily algorithm practice.
 
 ## Featured work
 
@@ -47,7 +47,7 @@ I build web apps that people actually use, on my own and in teams: an AI résum�
 
 ## Learning in public
 
-- 🧠 **Machine learning:** feedforward networks, predictive analytics, LLM decision support ([labs](https://github.com/issahtiyum?tab=repositories&q=lab))
+- 🧠 **Machine learning:** feedforward networks, predictive analytics, LLM decision support
 - 🧩 **Algorithms:** [NeetCode solutions](https://github.com/issahtiyum/neetcode-submissions) · [TensorTonic solutions](https://github.com/issahtiyum/TensorTonic-Solutions)
 - 💡 **Interests:** AI, automation, health tech and ed tech
 
