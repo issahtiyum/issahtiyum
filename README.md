@@ -1,20 +1,22 @@
-
+<div align="center">
 
 # Haris Issah Tiyumtaba
 
+</div>
 
+---
 
-
-
-I build web apps that people actually use: an AI résumé assistant for job seekers, a digital logic circuit simulator, and machine learning models that make sense of real-world data. Lately I've been going deeper on machine learning, working through neural networks, predictive analytics and LLM decision-support labs alongside daily algorithm practice.
+I build web apps that people actually use, on my own and in teams: an AI résumé assistant for job seekers, a blockchain land register for Ghana, and machine learning models that flag companies at risk of bankruptcy. Lately I've been going deeper on machine learning, working through neural networks, predictive analytics and LLM decision-support labs alongside daily algorithm practice.
 
 ## Featured work
 
-| Project | What it does | Built with |
-|---|---|---|
-| **[Resumaide](https://github.com/issahtiyum/Resumaide)** · [live](https://resumaid-gules.vercel.app) | AI assistant that tailors your CV to a job description and drafts cover letters. Serverless, rate-limited, payment-backed. | JavaScript, Cloudflare Workers, KV |
-| **[Bankruptcy Predictor](https://github.com/issahtiyum/intro-to-ai-project)** | Predicts company bankruptcy from financial data with a tuned random forest, plus feature-importance analysis. | Python, scikit-learn, Jupyter |
-| **[Logic Circuit Simulator](https://github.com/issahtiyum/Logic-Circuit-Simulator)** | Build and simulate digital logic circuits. | Python |
+| Project | What it does | My role | Built with |
+|---|---|---|---|
+| **[Resumaide](https://github.com/issahtiyum/Resumaide)** · [live](https://resumaid-gules.vercel.app) | AI assistant that tailors your CV to a job description and drafts cover letters. Serverless, rate-limited, payment-backed. | Solo | JavaScript, Cloudflare Workers, KV |
+| **[Standing Report Dashboard](https://github.com/Vitalik-Hakim/AI-project-report-tool)** | Financial due-diligence dashboard for screening acquisition targets: rule-based metrics, an ML distress classifier and an LLM assessment. | Team of 4. I built the bankruptcy-prediction model (calibrated random forest) and its feature selection. | Python, Flask, scikit-learn |
+| **[LandChain Ghana](https://github.com/ProjectBlockchainFall26/landchain-web)** | Blockchain land register: citizens register parcels with a verified Ghana Card, and Lands Commission officers review and approve on chain. | Team. I built the role-based navigation and access control for citizens, officers and the public. | TypeScript, Ethereum |
+| **[E-commerce Platform](https://github.com/Ewurakua419/final_project_database)** | Full marketplace with carts, checkout, vendor orders and shipping tracking, on a normalized relational database. | Team of 4, top contributor. Stored procedures, API and frontend, stock validation at checkout. | MySQL, Flask, JavaScript |
+| **[Logic Circuit Simulator](https://github.com/issahtiyum/Logic-Circuit-Simulator)** | Build and simulate digital logic circuits. | Solo | Python |
 
 ## Toolbox
 
@@ -30,6 +32,7 @@ I build web apps that people actually use: an AI résumé assistant for job seek
 **Frameworks and platforms**
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
