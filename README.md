@@ -21,7 +21,7 @@ I build systems on my own and in teams: an AI résumé assistant for job seekers
 <table>
   <tr>
     <td width="50%" align="center"><a href="https://resumaide.vercel.app"><img src="assets/resumaide.png" alt="Resumaide home page"></a><br><sub><b>Resumaide</b></sub></td>
-    <td width="50%" align="center"><a href="https://standing-report.onrender.com"><img src="assets/standing-report.png" alt="Standing Report Dashboard showing scores for AMC"></a><br><sub><b>Standing Report Dashboard</b></sub></td>
+    <td width="50%" align="center"><a href="https://standing-report.onrender.com"><img src="assets/standing-report.png" alt="Standing Report landing page with a ticker search and Tesla's two scores"></a><br><sub><b>Standing Report Dashboard</b></sub></td>
   </tr>
   <tr>
     <td width="50%" align="center"><a href="https://landchain-web-production.linostdarikai.workers.dev"><img src="assets/landchain.png" alt="LandChain Ghana landing page"></a><br><sub><b>LandChain Ghana</b></sub></td>
