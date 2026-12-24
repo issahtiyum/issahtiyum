@@ -13,16 +13,19 @@ I build systems on my own and in teams: an AI résumé assistant for job seekers
 | Project | What it does | My role | Built with |
 |---|---|---|---|
 | **[Resumaide](https://github.com/issahtiyum/Resumaide)** · [live](https://resumaide.vercel.app) | AI assistant that tailors your CV to a job description and drafts cover letters. Serverless, rate-limited, payment-backed. | Solo | JavaScript, Cloudflare Workers, KV |
-| **[Standing Report Dashboard](https://github.com/Vitalik-Hakim/AI-project-report-tool)** | Helps investors judge how healthy a company is before buying it. It scores the company's finances, predicts whether it might go bankrupt, and writes a plain-English summary. | Team of 4. I built the bankruptcy-prediction model (calibrated random forest) and its feature selection. | Python, Flask, scikit-learn |
+| **[Standing Report Dashboard](https://github.com/Vitalik-Hakim/AI-project-report-tool)** · [live](https://standing-report.onrender.com) | Helps investors judge how healthy a company is before buying it. It scores the company's finances, predicts whether it might go bankrupt, and flags where the two disagree. | Team of 4. I built the bankruptcy-prediction model (calibrated random forest) and its feature selection. | Python, Flask, scikit-learn |
 | **[LandChain Ghana](https://github.com/ProjectBlockchainFall26/landchain-web)** · [live](https://landchain-web-production.linostdarikai.workers.dev) | A tamper-proof record of who owns land in Ghana. Owners register their land with their Ghana Card, the Lands Commission approves it, and anyone can look up a title. | Team. I built the role-based navigation and access control for citizens, officers and the public. | TypeScript, Ethereum |
 | **[E-commerce Platform](https://github.com/Ewurakua419/final_project_database)** | Full marketplace with carts, checkout, vendor orders and shipping tracking, on a normalized relational database. | Team of 4, top contributor. Stored procedures, API and frontend, stock validation at checkout. | MySQL, Flask, JavaScript |
 | **[Logic Circuit Simulator](https://github.com/issahtiyum/Logic-Circuit-Simulator)** | Build and simulate digital logic circuits. | Solo | Python |
 
 <table>
   <tr>
-    <td width="33%" align="center"><a href="https://resumaide.vercel.app"><img src="assets/resumaide.png" alt="Resumaide home page"></a><br><sub><b>Resumaide</b></sub></td>
-    <td width="33%" align="center"><a href="https://landchain-web-production.linostdarikai.workers.dev"><img src="assets/landchain.png" alt="LandChain Ghana landing page"></a><br><sub><b>LandChain Ghana</b></sub></td>
-    <td width="33%" align="center"><a href="https://github.com/issahtiyum/Logic-Circuit-Simulator"><img src="assets/logic-circuit-simulator.png" alt="Logic Circuit Simulator with a truth table"></a><br><sub><b>Logic Circuit Simulator</b></sub></td>
+    <td width="50%" align="center"><a href="https://resumaide.vercel.app"><img src="assets/resumaide.png" alt="Resumaide home page"></a><br><sub><b>Resumaide</b></sub></td>
+    <td width="50%" align="center"><a href="https://standing-report.onrender.com"><img src="assets/standing-report.png" alt="Standing Report Dashboard showing scores for AMC"></a><br><sub><b>Standing Report Dashboard</b></sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://landchain-web-production.linostdarikai.workers.dev"><img src="assets/landchain.png" alt="LandChain Ghana landing page"></a><br><sub><b>LandChain Ghana</b></sub></td>
+    <td width="50%" align="center"><a href="https://github.com/issahtiyum/Logic-Circuit-Simulator"><img src="assets/logic-circuit-simulator.png" alt="Logic Circuit Simulator with a truth table"></a><br><sub><b>Logic Circuit Simulator</b></sub></td>
   </tr>
 </table>
 
