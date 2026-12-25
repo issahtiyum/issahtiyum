@@ -20,7 +20,7 @@ I build systems on my own and in teams: an AI résumé assistant for job seekers
 
 <table>
   <tr>
-    <td width="50%" align="center"><a href="https://resumaide.vercel.app"><img src="assets/resumaide.png" alt="Resumaide home page with a job advert beside a CV and the matching words highlighted"></a><br><sub><b>Resumaide</b></sub></td>
+    <td width="50%" align="center"><a href="https://resumaide.vercel.app"><img src="assets/resumaide-home.png" alt="Resumaide home page with a job advert beside a CV and the matching words highlighted"></a><br><sub><b>Resumaide</b></sub></td>
     <td width="50%" align="center"><a href="https://standing-report.onrender.com"><img src="assets/standing-report.png" alt="Standing Report landing page with a ticker search and Tesla's two scores"></a><br><sub><b>Standing Report Dashboard</b></sub></td>
   </tr>
   <tr>
