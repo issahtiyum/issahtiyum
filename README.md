@@ -8,6 +8,8 @@
 
 I build systems on my own and in teams: an AI résumé assistant for job seekers, a blockchain land register for Ghana, and machine learning models that flag companies at risk of bankruptcy. Lately I've been going deeper on machine learning, working through neural networks, predictive analytics and LLM decision-support labs alongside daily algorithm practice.
 
+You can see more on my portfolio: **[issahtiyum.github.io](https://issahtiyum.github.io)**
+
 ## Featured work
 
 | Project | What it does | My role | Built with |
