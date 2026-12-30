@@ -35,7 +35,7 @@ You can see more on my portfolio: **[issahtiyum.github.io](https://issahtiyum.gi
 
 | Project | What it does | My contribution | Status |
 |---|---|---|---|
-| **[Video Subtitle Remover](https://github.com/YaoFANGUK/video-subtitle-remover)** | AI app that removes burned-in subtitles from videos. | Fix for a macOS crash that closed the app when the pointer entered the subtitle selection box, caused by a bug in Qt 6.11. | [![Pull request status](https://img.shields.io/github/pulls/detail/state/YaoFANGUK/video-subtitle-remover/275?style=flat-square&label=pull%20request)](https://github.com/YaoFANGUK/video-subtitle-remover/pull/275) |
+| **[Video Subtitle Remover](https://github.com/YaoFANGUK/video-subtitle-remover)** | AI app that removes burned-in subtitles from videos. | Fix for a macOS crash that closed the app when the pointer entered the subtitle selection box, caused by a bug in Qt 6.11. | [![Pull request status](https://img.shields.io/github/pulls/detail/state/YaoFANGUK/video-subtitle-remover/275?style=flat-square&label=PR)](https://github.com/YaoFANGUK/video-subtitle-remover/pull/275) |
 
 ## Toolbox
 
